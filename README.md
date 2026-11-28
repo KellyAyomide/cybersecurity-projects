@@ -1,20 +1,14 @@
-# Cybersecurity
+# Cybersecurity & Digital Protection
 
-My journey learning how to protect computer systems, networks and information.
-
-## What I'm learning
-- Networking and operating system basics
-- Security principles and common threats
-- System hardening and defensive security
+Practical learning focused on protecting personal data, digital identity and information systems.
 
 ## Start here
-- [Beginner learning notes](notes/README.md)
-- [First practical lab: local security audit](security-labs/local-audit/README.md)
-- [Simple lab report template](reports/TEMPLATE.md)
+- [Beginner notes](notes/README.md)
+- [Local security audit](security-labs/local-audit/README.md)
+- [Privacy and identity challenge projects](projects/README.md)
+- [Security report template](reports/TEMPLATE.md)
+- [Education and consulting resources](education/README.md)
 
-## Progress
-- [ ] Learn basic networking
-- [ ] Understand common security threats
-- [ ] Complete my first local security audit
+[100-day challenge](https://github.com/KellyAyomide/KellyAyomide/blob/master/CHALLENGE.md)
 
-All exercises are performed on my own systems or authorized labs. This is a learning portfolio, not a record of completed professional engagements.
+Use owned or authorized systems only. Publish sanitized results and distinguish planned work from completed work.
