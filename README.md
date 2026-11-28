@@ -1,12 +1,20 @@
-# Cybersecurity Engineering Projects
+# Cybersecurity
 
-Defensive engineering and practical security experiments on owned or explicitly authorized systems.
+My journey learning how to protect computer systems, networks and information.
 
-## Learning tracks
-Networking, operating systems, secure configuration, threat modeling, vulnerability management, detection and remediation.
+## What I'm learning
+- Networking and operating system basics
+- Security principles and common threats
+- System hardening and defensive security
 
-## First project
-[Local configuration audit](security-labs/local-audit/README.md).
+## Start here
+- [Beginner learning notes](notes/README.md)
+- [First practical lab: local security audit](security-labs/local-audit/README.md)
+- [Simple lab report template](reports/TEMPLATE.md)
 
-## Project standards
-Document scope, authorization, environment, evidence, findings, remediation and validation. Do not scan third-party systems without permission or commit credentials.
+## Progress
+- [ ] Learn basic networking
+- [ ] Understand common security threats
+- [ ] Complete my first local security audit
+
+All exercises are performed on my own systems or authorized labs. This is a learning portfolio, not a record of completed professional engagements.
